@@ -45,7 +45,9 @@ jobs:
       - name: Install dependencies
         env:
           # onnxruntime-node's postinstall downloads GPU/CUDA binaries from GitHub,
-          # which 404s on CI. The build is CPU-only, so skip them.
+          # which 404s on CI. Nothing runs onnxruntime under Node (the build only
+          # copies browser bundles), so skip them. package.json's allowScripts
+          # denies that script too, but Node 22's bundled npm 10 ignores allowScripts.
           ONNXRUNTIME_NODE_INSTALL_CUDA: skip
         run: npm install
 
