@@ -1,0 +1,6 @@
+# Only for build:voice (the cloned commentator's Pocket TTS voice embedding)
+numpy==2.3.2
+onnxruntime==1.27.0
+safetensors==0.8.0
+soundfile==0.13.0
+librosa==0.10.2

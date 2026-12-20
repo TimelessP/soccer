@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8a37"/><stop offset="1" stop-color="#1b5e20"/></linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".18" r=".8"><stop offset="0" stop-color="#fffde7" stop-opacity=".28"/><stop offset="1" stop-color="#fffde7" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ball" cx=".38" cy=".34" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset=".75" stop-color="#e9eef0"/><stop offset="1" stop-color="#b9c3c7"/></radialGradient>
+  </defs>
+  <!-- full bleed, so it also works as a maskable icon: everything that matters sits inside the middle 80% -->
+  <rect width="512" height="512" fill="url(#grass)"/>
+  <g fill="#ffffff" opacity=".07"><rect x="0" y="0" width="512" height="64"/><rect x="0" y="128" width="512" height="64"/><rect x="0" y="256" width="512" height="64"/><rect x="0" y="384" width="512" height="64"/></g>
+  <rect width="512" height="512" fill="url(#glow)"/>
+  <g fill="none" stroke="#e8f5e9" stroke-opacity=".75" stroke-width="10">
+    <path d="M60 256H452"/>
+    <circle cx="256" cy="256" r="96"/>
+    <path d="M176 60v70h160V60M176 452v-70h160v70"/>
+  </g>
+  <ellipse cx="270" cy="330" rx="70" ry="16" fill="#0b3d10" opacity=".45"/>
+  <circle cx="256" cy="256" r="74" fill="url(#ball)" stroke="#2b3438" stroke-width="5"/>
+  <g fill="#1f2629">
+    <path d="M256 222l32 23-12 38h-40l-12-38z"/>
+    <path d="M256 182c14 0 27 4 38 10l-6 22-32 8-32-8-6-22c11-6 24-10 38-10z" opacity=".9"/>
+    <path d="M322 236l8 40-20 26-22-12 12-38z" opacity=".9"/>
+    <path d="M190 236l22 16 12 38-22 12-20-26z" opacity=".9"/>
+    <path d="M226 304h60l10 20c-12 6-26 9-40 9s-28-3-40-9z" opacity=".9"/>
+  </g>
+</svg>

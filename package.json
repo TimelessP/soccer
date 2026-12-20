@@ -1,0 +1,37 @@
+{
+  "name": "soccer",
+  "version": "1.0.0",
+  "description": "Procedural Cup Final: a procedural soccer match with live commentary, as its own PWA.",
+  "author": "Timeless Prototype",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "npm run build:voice && npm run build:site",
+    "build:site": "node scripts/build.mjs",
+    "build:voice": "./.venv/bin/python scripts/tts/generate_voice_embedding.py --input assets/audio/commentator-sample-20s.wav --output assets/vendor/tts/pocket-tts/onnx/english_2026-04/voice-commentator.safetensors",
+    "clean": "node scripts/build.mjs --clean",
+    "serve": "npm run build:site && npx http-server dist -p 4174"
+  },
+  "dependencies": {
+    "piper-tts-web": "^1.1.2"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "overrides": {
+    "follow-redirects": "^1.16.2",
+    "protobufjs": "^7.5.8",
+    "@protobufjs/utf8": "^1.1.1",
+    "qs": "^6.16.1",
+    "tar": "^8.1.6",
+    "sharp": "^0.35.5"
+  },
+  "allowScripts": {
+    "onnxruntime-node@1.20.1": false,
+    "protobufjs@7.6.6": true
+  }
+}
